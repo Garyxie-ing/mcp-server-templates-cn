@@ -1,5 +1,7 @@
 # MCP Server Templates + Chinese Ecosystem Registry
 
+[![Glama](https://glama.ai/mcp/servers/Garyxie-ing/mcp-server-templates-cn/badges/score.svg)](https://glama.ai/mcp/servers/Garyxie-ing/mcp-server-templates-cn)
+
 > Fork first, then adapt a template.
 
 In one sentence: MCP (Model Context Protocol) is an open protocol that lets AI applications call external tools and data. This repo gives you two ready-to-run MCP Server templates, plus a registry of MCP tools focused on Chinese services — verified real projects only.
